@@ -47,12 +47,23 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
-    # Add user sources here
+    Services/scheduler.c
+    Services/software_timer.c
+    Drivers/BKIT_Arm4/Src/button.c
+    Drivers/BKIT_Arm4/Src/buzzer.c
+    Drivers/BKIT_Arm4/Src/ds3231.c
+    Drivers/BKIT_Arm4/Src/lcd.c
+    Drivers/BKIT_Arm4/Src/led_7seg.c
+    Drivers/BKIT_Arm4/Src/sensor.c
+    Drivers/BKIT_Arm4/Src/uart.c
+    Drivers/BKIT_Arm4/Src/utils.c
 )
 
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
-    # Add user defined include paths
+    App
+    Services
+    Drivers/BKIT_Arm4/Inc
 )
 
 # Add project symbols (macros)
